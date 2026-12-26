@@ -1,0 +1,298 @@
+{
+  "geometry": {
+    "CaliClaw_Pocket_v2": {
+      "sha256": "f5ab5ddcf9ca3872c50c9a06c34a43a0cf76eba1cf1bea83dc5f9e3906a12197",
+      "size_mm": [
+        44,
+        38,
+        29
+      ],
+      "triangles": 908,
+      "volume_mm3": 11896.872,
+      "closed_solids": 1,
+      "bed_contact_patches": 1,
+      "bed_area_mm2": 537.68,
+      "sections_at_0_20_mm": 145,
+      "floating_islands": 0,
+      "roof_layers": [
+        16,
+        91,
+        111
+      ],
+      "toe_gap_mm": 8,
+      "flat_belly_roof_mm2": 42,
+      "bridge_span_mm": 6,
+      "belly_z_mm": 3,
+      "tip_gaps_at_y_minus_6_mm": [
+        2.4042,
+        2.4042
+      ],
+      "body_flats_mm": [
+        20,
+        16
+      ],
+      "jaw_to_cheek_mm": 1.6,
+      "arm_incline_deg": 45,
+      "tail_plateaus_mm": [
+        13,
+        10,
+        7,
+        4,
+        2.4
+      ]
+    },
+    "CaliClaw_Belly_Check_v2": {
+      "sha256": "8779ac8c34fd46bfbe1e668f05b54319dcb14a9dd59d97fd9eea80811cfa470b",
+      "size_mm": [
+        24,
+        13.2,
+        4.8
+      ],
+      "triangles": 196,
+      "volume_mm3": 996.0153,
+      "closed_solids": 1,
+      "bed_contact_patches": 1,
+      "bed_area_mm2": 212.16,
+      "sections_at_0_20_mm": 24,
+      "floating_islands": 0,
+      "roof_layers": [
+        16
+      ],
+      "toe_gap_mm": 8,
+      "flat_belly_roof_mm2": 42,
+      "bridge_span_mm": 6,
+      "belly_z_mm": 3
+    },
+    "step_volume_mm3": 11896.872,
+    "step_sha256": "e76faec93ecb5dae06ed7bbf31087ca87281ef195cd29d5f208a12ef0f3221e2"
+  },
+  "slicing": {
+    "physical_print": false,
+    "slicer": "PrusaSlicer 2.9.2",
+    "analysis": "Kessho 0.1.0",
+    "profile_sha256": "36b36d217d83f32de1fdf038b209138ba0a0edfc271a181b8b05941c64f83a9f",
+    "profile": "Ender-3 / PLA 0.4 mm · Kessho tools/ender3-preset with overrides",
+    "layer_mm": 0.2,
+    "first_layer_mm": 0.2,
+    "perimeters": 3,
+    "top_layers": 4,
+    "bottom_layers": 4,
+    "infill_percent": 15,
+    "supports": false,
+    "brim_mm": 0,
+    "skirts": 0,
+    "results": {
+      "CaliClaw_Pocket_v1": {
+        "stl_sha256": "befbeba91071d63369eaf09ac7783c8279d363f37b22eeec631d6febcd8ee954",
+        "kessho_bed_area_mm2": 354,
+        "gcode_sha256": "1b4f0bd7839b50112aab3b479ec7cbfb337f7118fbf947a583cb7a6e8e336940",
+        "layers": 145,
+        "estimated_s": 3584,
+        "estimated_g": 6.58,
+        "prusa_stability_warnings": [
+          "Floating bridge anchors",
+          "Low bed adhesion"
+        ],
+        "kessho_state": "partial",
+        "issues": [
+          {
+            "line": 1,
+            "code": "profile-default-tool"
+          },
+          {
+            "line": 27,
+            "code": "homing"
+          },
+          {
+            "line": 28,
+            "code": "position-gap"
+          },
+          {
+            "line": 29,
+            "code": "position-gap"
+          },
+          {
+            "line": 35161,
+            "code": "unknown-role"
+          },
+          {
+            "line": 28,
+            "code": "time-gap"
+          }
+        ],
+        "belly_bridge": {
+          "layer": 26,
+          "z_mm": 5.2,
+          "direction": "Y",
+          "long_infill_segments": 40,
+          "bridge_infill_lines": [
+            12836,
+            12924
+          ],
+          "longest_segment_with_anchors_mm": 14.644
+        },
+        "support_advance_mm": 0.0
+      },
+      "CaliClaw_Pocket_v2": {
+        "stl_sha256": "f5ab5ddcf9ca3872c50c9a06c34a43a0cf76eba1cf1bea83dc5f9e3906a12197",
+        "kessho_bed_area_mm2": 537.68,
+        "gcode_sha256": "c051a5dec3e65f1040865dbef7b3da4baf182016d276615ed0f622068fd65f6c",
+        "layers": 145,
+        "estimated_s": 3771,
+        "estimated_g": 7.25,
+        "prusa_stability_warnings": [],
+        "kessho_state": "partial",
+        "issues": [
+          {
+            "line": 1,
+            "code": "profile-default-tool"
+          },
+          {
+            "line": 27,
+            "code": "homing"
+          },
+          {
+            "line": 28,
+            "code": "position-gap"
+          },
+          {
+            "line": 29,
+            "code": "position-gap"
+          },
+          {
+            "line": 28,
+            "code": "time-gap"
+          }
+        ],
+        "belly_bridge": {
+          "layer": 16,
+          "z_mm": 3.2,
+          "direction": "X",
+          "long_infill_segments": 15,
+          "bridge_infill_lines": [
+            11808,
+            11842
+          ],
+          "longest_segment_with_anchors_mm": 9.128
+        },
+        "support_advance_mm": 0.0
+      },
+      "CaliClaw_Belly_Check_v2": {
+        "stl_sha256": "8779ac8c34fd46bfbe1e668f05b54319dcb14a9dd59d97fd9eea80811cfa470b",
+        "kessho_bed_area_mm2": 212.16,
+        "gcode_sha256": "da7844b3ed1ea7cb1224cc0bfa3a2c2d099f1636dbf9bb4278518ac779c03925",
+        "layers": 24,
+        "estimated_s": 614,
+        "estimated_g": 1.08,
+        "prusa_stability_warnings": [],
+        "kessho_state": "partial",
+        "issues": [
+          {
+            "line": 1,
+            "code": "profile-default-tool"
+          },
+          {
+            "line": 27,
+            "code": "homing"
+          },
+          {
+            "line": 28,
+            "code": "position-gap"
+          },
+          {
+            "line": 29,
+            "code": "position-gap"
+          },
+          {
+            "line": 28,
+            "code": "time-gap"
+          }
+        ],
+        "belly_bridge": {
+          "layer": 16,
+          "z_mm": 3.2,
+          "direction": "X",
+          "long_infill_segments": 15,
+          "bridge_infill_lines": [
+            5299,
+            5331
+          ],
+          "longest_segment_with_anchors_mm": 9.128
+        },
+        "support_advance_mm": 0.0
+      }
+    },
+    "notes": "Slicer estimates only. The segment lengths include anchoring material. Kessho flagged startup motion and profile assumptions. Generated G-code is excluded.",
+    "bridge_pass_definition": "Positive-advance bridge infill segments longer than 5 mm on the first layer above the belly.",
+    "comparison_profile_detail": "The recorded SHA-256 covers the base preset before the listed overrides.",
+    "additional_checks": [
+      {
+        "model": "CaliClaw_Pocket_v2",
+        "profile": "Ender-3 preset with layer height override",
+        "printer_model": "ENDER3",
+        "layer_mm": 0.15,
+        "first_layer_mm": 0.2,
+        "supports": false,
+        "stability_warning": false
+      },
+      {
+        "model": "CaliClaw_Pocket_v2",
+        "profile": "Ender-3 preset with layer height override",
+        "printer_model": "ENDER3",
+        "layer_mm": 0.2,
+        "first_layer_mm": 0.2,
+        "supports": false,
+        "stability_warning": false
+      },
+      {
+        "model": "CaliClaw_Pocket_v2",
+        "profile": "Ender-3 preset with layer height override",
+        "printer_model": "ENDER3",
+        "layer_mm": 0.25,
+        "first_layer_mm": 0.2,
+        "supports": false,
+        "stability_warning": false
+      },
+      {
+        "model": "CaliClaw_Pocket_v1",
+        "profile": "CaliClaw ender3-proven-pla.ini",
+        "printer_model": "ENDER3BLTOUCH",
+        "layer_mm": 0.2,
+        "first_layer_mm": 0.2,
+        "supports": false,
+        "stability_warning": true
+      },
+      {
+        "model": "CaliClaw_Pocket_v2",
+        "profile": "CaliClaw ender3-proven-pla.ini",
+        "printer_model": "ENDER3BLTOUCH",
+        "layer_mm": 0.2,
+        "first_layer_mm": 0.2,
+        "supports": false,
+        "stability_warning": false
+      },
+      {
+        "model": "CaliClaw_Belly_Check_v2",
+        "profile": "CaliClaw ender3-proven-pla.ini",
+        "printer_model": "ENDER3BLTOUCH",
+        "layer_mm": 0.2,
+        "first_layer_mm": 0.2,
+        "supports": false,
+        "stability_warning": false
+      }
+    ]
+  },
+  "v1_reference": {
+    "stl_sha256": "befbeba91071d63369eaf09ac7783c8279d363f37b22eeec631d6febcd8ee954",
+    "size_mm": [
+      36,
+      38,
+      29
+    ],
+    "bed_contact_patches": 3,
+    "bed_area_mm2": 354,
+    "flat_belly_roof_mm2": 210,
+    "belly_z_mm": 5,
+    "toe_gap_mm": 10
+  }
+}

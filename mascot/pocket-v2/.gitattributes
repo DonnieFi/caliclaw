@@ -1,0 +1,4 @@
+# Keep exported CAD and the self-contained review byte-identical across platforms.
+*.step binary linguist-generated=true
+*.stl binary linguist-generated=true
+CaliClaw_Pocket_v2_Review.html -text -diff linguist-generated=true

@@ -24,7 +24,13 @@ The browser is the bench. OpenClaw opens the same project through the `caliclaw`
 
 ## Print the mascot
 
-[Pocket CaliClaw](https://www.thingiverse.com/thing:7424671) is the calibration print for this shop: a compact claw, small enough to finish while you watch the first layers. It is an independent OpenClaw-inspired fan project, not an official model. The workbench preview and image below show the real STL: the face is the flat front, and the steps are the tail on the back.
+[Pocket CaliClaw](https://www.thingiverse.com/thing:7424671) is the calibration print for this shop. It is an independent OpenClaw-inspired fan project.
+
+**[Pocket v2](mascot/pocket-v2/README.md)** gives each claw two distinct tips and puts a 6 mm bridge under the belly. The arms still test a 45° overhang. Try the [short belly check](mascot/pocket-v2/CaliClaw_Belly_Check_v2.stl) or slice the [full v2 STL](mascot/pocket-v2/CaliClaw_Pocket_v2.stl). Both have been checked in software and await a physical print.
+
+### Pocket v1
+
+The workbench preview and image below show the original Pocket v1 STL. The face is the flat front, and the steps are the tail on the back.
 
 <p align="center">
   <img src="mascot/pocket-caliclaw.png" alt="Pocket CaliClaw mesh, same scale. Front shows the face. Rear shows the stepped tail." width="720">
@@ -37,7 +43,7 @@ The browser is the bench. OpenClaw opens the same project through the `caliclaw`
 | Units | millimetres, import at 100% |
 | Pose | upright, as supplied. Feet and tail already sit on Z = 0 |
 
-The Thingiverse page also has an editable STEP file. This copy is Pocket v1 only.
+The Thingiverse page also has an editable STEP file. The measurements below are for v1.
 
 ### A first slice
 
